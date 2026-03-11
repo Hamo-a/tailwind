@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project5</title>
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body class="bg-gray-100 box-border box-content">
+
+    <header>
+        <nav class="w-full flex items-center justify-between 
+    px-4 py-4 bg-white shadow-md
+    md:px-8 lg:px-16">
+
+            <!-- Brand -->
+            <div class="flex items-center gap-2">
+
+                <h1 class="text-blue-800 font-bold 
+            text-base sm:text-lg lg:text-xl">
+                    Digital Pro
+                </h1>
+
+                <span class="text-xs sm:text-sm
+            bg-blue-100 text-blue-800
+            px-3 py-1 rounded-full">
+                    Marketing Agency
+                </span>
+
+            </div>
+
+            <!-- Navigation Links -->
+            <ul class="hidden md:flex items-center gap-6 
+        text-gray-700 font-medium 
+        text-sm lg:text-base">
+
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Services</a></li>
+                <li><a href="#">Our Works</a></li>
+                <li><a href="#">Our Team</a></li>
+                <li><a href="#">Contact</a></li>
+
+            </ul>
+
+            <!-- Button -->
+            <button class="bg-blue-500 text-white 
+        px-3 py-2 
+        sm:px-4 sm:py-2
+        rounded-lg
+        hover:bg-blue-600
+        transition-colors duration-300
+        text-sm lg:text-base">
+
+                Get Started
+
+            </button>
+
+        </nav>
+    </header>
+    <!-- Hero  -->
+    <main>
+        <div class="mx-auto h-screen flex flex-col items-center gap-8 px-4 py-8
+        md:flex-row md:gap-16 md:px-8 
+        lg:px-16 lg:gap-24">
+            <!-- Left -->
+            <div class="space-y-8 flex flex-col justify-center">
+                <h2 class="font-bold
+                text-base
+                sm:text-lg
+                md:text-xl
+                lg:text-3xl
+                xl:text-4xl">
+                    We Create <span class="text-blue-800">Digital Success</span> for Your Brand
+                </h2>
+                <p class="text-gray-600
+                text-sm
+                sm:text-base
+                md:text-lg">
+                    We provide integrated marketing solutions that help your company grow and increase sales through
+                    innovative strategies.
+                </p>
+                <!-- Status -->
+                <div class="flex flex-wrap gap-5">
+                    <div class="text-sm sm:text-base md:text-lg flex items-center gap-2">
+                        <i
+                            class="fa-solid fa-check bg-green-500 p-1 rounded-full text-white w-6 h-6 flex items-center justify-center"></i>
+                        10+ Years Experience
+                    </div>
+                    <div class="text-sm sm:text-base md:text-lg flex items-center gap-2">
+                        <i
+                            class="fa-solid fa-check bg-green-500 p-1 rounded-full text-white w-6 h-6 flex items-center justify-center"></i>
+                        +500 Clients
+                    </div>
+                    <div class="text-sm sm:text-base md:text-lg flex items-center gap-2">
+                        <i
+                            class="fa-solid fa-check bg-green-500 p-1 rounded-full text-white w-6 h-6 flex items-center justify-center"></i>
+                        Professional Team
+                    </div>
+                </div>
+                <!-- Buttons -->
+                <div class="flex gap-4 w-full">
+                    <button class="bg-blue-700 flex-1 py-4
+                    text-white rounded-lg
+                    hover:bg-blue-600 transition-all duration-300 shadow-lg">
+                        Start Your Project
+                    </button>
+                    <button class="flex-1 text-gray-700 py-4
+                    border-2 border-gray-300 rounded-lg
+                    hover:text-blue-700 hover:border-blue-700
+                    transition-colors duration-300">
+                        <i class="fa-solid fa-play"></i> Learn More
+                    </button>
+                </div>
+            </div>
+            <!-- Right -->
+            <div class="w-[90%] mx-auto h-80 lg:h-96
+            bg-gradient-to-br from-blue-500 to-purple-500
+            rounded-xl relative ">
+                <div class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2">
+                    <i class="fas fa-chart-line text-8xl text-white/50"></i>
+                </div>
+                <div class="absolute size-16 rounded-full bg-white/10  top-5 right-5"></div>
+                <div class="absolute size-32 rounded-full bg-white/10  bottom-2 left-5"></div>
+                <div class="absolute -left-6 bottom-[-8%]
+                    flex items-center gap-4
+                    bg-white p-3 rounded-lg shadow-lg">
+                    <i
+                        class="fa-solid fa-users bg-green-500 w-8 h-8 flex items-center justify-center rounded-full text-white"></i>
+                    <div>
+                        <p class="text-sm text-gray-600">Happy Clients</p>
+                        <h3 class="font-bold text-lg">+500</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <!-- Features  -->
+    <section>
+        <div class="px-4 py-8 md:px-8 lg:px-16
+        grid gap-6
+        md:grid-cols-2
+        lg:grid-cols-3">
+            <!-- Card 1 -->
+            <div class="p-6 bg-white rounded-xl border border-gray-200 space-y-4
+            transition duration-300
+            hover:-translate-y-2
+            hover:shadow-xl
+            hover:border-blue-400">
+                <div class="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center">
+                    <i class="fa-solid fa-chart-line text-blue-600"></i>
+                </div>
+                <h3 class="font-semibold text-lg">
+                    Search Engine Optimization
+                </h3>
+                <p class="text-gray-600 text-sm">
+                    We ensure your website appears on the first pages of search engines and increases qualified
+                    visitors.
+                </p>
+                <ul class="space-y-2 text-sm text-gray-600">
+                    <li>✓ Keyword Analysis</li>
+                    <li>✓ Content Optimization</li>
+                    <li>✓ Link Building</li>
+                </ul>
+            </div>
+            <!-- Card 2 -->
+            <div class="p-6 bg-white rounded-xl border border-gray-200 space-y-4
+            transition duration-300
+            hover:-translate-y-2
+            hover:shadow-xl
+            hover:border-purple-400">
+                <div class="w-12 h-12 bg-purple-100 rounded-lg flex items-center justify-center">
+                    <i class="fa-brands fa-facebook text-purple-600"></i>
+                </div>
+                <h3 class="font-semibold text-lg">
+                    Social Media Marketing
+                </h3>
+                <p class="text-gray-600 text-sm">
+                    We manage your advertising campaigns on Facebook and Instagram with high professionalism.
+                </p>
+                <ul class="space-y-2 text-sm text-gray-600">
+                    <li>✓ Precise Targeting</li>
+                    <li>✓ Results Analysis</li>
+                    <li>✓ Campaign Optimization</li>
+                </ul>
+            </div>
+            <!-- Card 3 -->
+            <div class="p-6 bg-white rounded-xl border border-gray-200 space-y-4
+            transition duration-300
+            hover:-translate-y-2
+            hover:shadow-xl
+            hover:border-green-400">
+                <div class="w-12 h-12 bg-green-100 rounded-lg flex items-center justify-center">
+                    <i class="fa-solid fa-code text-green-600"></i>
+                </div>
+                <h3 class="font-semibold text-lg">
+                    Website Design & Development
+                </h3>
+                <p class="text-gray-600 text-sm">
+                    We design professional websites that are compatible with all devices and modern standards.
+                </p>
+                <ul class="space-y-2 text-sm text-gray-600">
+                    <li>✓ Responsive Design</li>
+                    <li>✓ High Speed</li>
+                    <li>✓ Easy Management</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+    <!-- Stats Section -->
+    <section>
+        <div class="px-4 py-12 md:px-8 lg:px-16
+    bg-gradient-to-r from-blue-500 to-purple-500
+    text-white relative overflow-hidden
+    grid grid-cols-2 gap-6
+    md:grid-cols-3
+    lg:grid-cols-4">
+            <!-- Decorative circles -->
+            <div class="absolute w-32 h-32 rounded-full bg-white/10 -top-10 -left-10"></div>
+            <div class="absolute w-52 h-52 rounded-full bg-white/10 -bottom-20 -right-20"></div>
+            <!-- Stat 1 -->
+            <div class="text-center space-y-2">
+                <h2 class="text-3xl font-bold">+500</h2>
+                <p class="text-sm text-white/80">Happy Clients</p>
+            </div>
+            <!-- Stat 2 -->
+            <div class="text-center space-y-2">
+                <h2 class="text-3xl font-bold">+1000</h2>
+                <p class="text-sm text-white/80">Projects Completed</p>
+            </div>
+            <!-- Stat 3 -->
+            <div class="text-center space-y-2">
+                <h2 class="text-3xl font-bold">+50</h2>
+                <p class="text-sm text-white/80">Expert Team Members</p>
+            </div>
+            <!-- Stat 4 -->
+            <div class="text-center space-y-2
+        md:col-span-3 md:justify-self-center
+        lg:col-span-1 lg:justify-self-center">
+                <h2 class="text-3xl font-bold">+10</h2>
+                <p class="text-sm text-white/80">Years of Experience</p>
+            </div>
+        </div>
+    </section>
+    <!-- Team  -->
+    <section>
+        <div class="px-4 py-12 md:px-8 lg:px-16">
+            <h3 class="text-2xl font-bold text-center mb-2">Our Creative Team</h3>
+            <p class="text-center text-gray-600 mb-10">
+                An experienced team of professionals who are passionate about what they do.
+            </p>
+            <div class="grid grid-cols-1 gap-6
+            sm:grid-cols-2
+            lg:grid-cols-4">
+                <!-- Card 1 -->
+                <div
+                    class="group w-full h-[400px] flex flex-col items-center bg-white rounded-xl border border-gray-200 space-y-4 pb-5 overflow-hidden transition hover:-translate-y-2 hover:shadow-xl">
+                    <div
+                        class="relative h-[80%] w-full bg-gradient-to-br from-blue-500 to-purple-500 flex items-center justify-center">
+                        <div
+                            class="flex justify-center items-center size-28 bg-white rounded-full ring-4 ring-white/40">
+                            <i class="fa-solid fa-user text-purple-500 text-[50px]"></i>
+                        </div>
+                        <!-- Hover -->
+                        <div
+                            class="absolute inset-0 flex items-center justify-center gap-4 bg-blue-700/80 opacity-0 group-hover:opacity-100 transition">
+                            <div class="flex items-center justify-center size-9 rounded-full bg-white text-blue-700">
+                                <i class="fa-brands fa-facebook-f"></i>
+                            </div>
+                            <div class="flex items-center justify-center size-9 rounded-full bg-white text-blue-700">
+                                <i class="fa-brands fa-twitter"></i>
+                            </div>
+                            <div class="flex items-center justify-center size-9 rounded-full bg-white text-blue-700">
+                                <i class="fa-brands fa-linkedin-in"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <h4 class="font-semibold text-lg">Ahmed Mohamed</h4>
+                    <p class="text-blue-600 font-medium">Marketing Director</p>
+                    <p class="text-gray-500 text-sm">experience in digital marketing</p>
+                </div>
+                <!-- Card 2 -->
+                <div
+                    class="group w-full h-[400px] flex flex-col items-center bg-white rounded-xl border border-gray-200 space-y-4 pb-5 overflow-hidden transition hover:-translate-y-2 hover:shadow-xl">
+                    <div
+                        class="relative h-[80%] w-full bg-gradient-to-br from-purple-500 to-pink-500 flex items-center justify-center">
+                        <div
+                            class="flex justify-center items-center size-28 bg-white rounded-full ring-4 ring-white/40">
+                            <i class="fa-solid fa-user text-pink-500 text-[50px]"></i>
+                        </div>
+                        <div
+                            class="absolute inset-0 flex items-center justify-center gap-4 bg-purple-700/80 opacity-0 group-hover:opacity-100 transition">
+                            <div class="flex items-center justify-center size-9 rounded-full bg-white text-purple-700">
+                                <i class="fa-brands fa-facebook-f"></i>
+                            </div>
+                            <div class="flex items-center justify-center size-9 rounded-full bg-white text-purple-700">
+                                <i class="fa-brands fa-twitter"></i>
+                            </div>
+                            <div class="flex items-center justify-center size-9 rounded-full bg-white text-purple-700">
+                                <i class="fa-brands fa-linkedin-in"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <h4 class="font-semibold text-lg">Sarah Ali</h4>
+                    <p class="text-purple-600 font-medium">Social Media Manager</p>
+                    <p class="text-gray-500 text-sm">Expert in brand engagement growth</p>
+                </div>
+                <!-- Card 3 -->
+                <div
+                    class="group w-full h-[400px] flex flex-col items-center bg-white rounded-xl border border-gray-200 space-y-4 pb-5 overflow-hidden transition hover:-translate-y-2 hover:shadow-xl">
+                    <div
+                        class="relative h-[80%] w-full bg-gradient-to-br from-green-500 to-cyan-400 flex items-center justify-center">
+                        <div
+                            class="flex justify-center items-center size-28 bg-white rounded-full ring-4 ring-white/40">
+                            <i class="fa-solid fa-user text-green-500 text-[50px]"></i>
+                        </div>
+                        <div
+                            class="absolute inset-0 flex items-center justify-center gap-4 bg-green-700/80 opacity-0 group-hover:opacity-100 transition">
+                            <div class="flex items-center justify-center size-9 rounded-full bg-white text-green-700">
+                                <i class="fa-brands fa-facebook-f"></i>
+                            </div>
+                            <div class="flex items-center justify-center size-9 rounded-full bg-white text-green-700">
+                                <i class="fa-brands fa-twitter"></i>
+                            </div>
+                            <div class="flex items-center justify-center size-9 rounded-full bg-white text-green-700">
+                                <i class="fa-brands fa-linkedin-in"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <h4 class="font-semibold text-lg">Mohamed Adel</h4>
+                    <p class="text-green-600 font-medium">Web Developer</p>
+                    <p class="text-gray-500 text-sm">Building scalable web applications</p>
+                </div>
+                <!-- Card 4 -->
+                <div
+                    class="group w-full h-[400px] flex flex-col items-center bg-white rounded-xl border border-gray-200 space-y-4 pb-5 overflow-hidden transition hover:-translate-y-2 hover:shadow-xl">
+                    <div
+                        class="relative h-[80%] w-full bg-gradient-to-br from-yellow-400 to-orange-500 flex items-center justify-center">
+                        <div
+                            class="flex justify-center items-center size-28 bg-white rounded-full ring-4 ring-white/40">
+                            <i class="fa-solid fa-user text-orange-500 text-[50px]"></i>
+                        </div>
+                        <div
+                            class="absolute inset-0 flex items-center justify-center gap-4 bg-orange-700/80 opacity-0 group-hover:opacity-100 transition">
+                            <div class="flex items-center justify-center size-9 rounded-full bg-white text-orange-700">
+                                <i class="fa-brands fa-facebook-f"></i>
+                            </div>
+                            <div class="flex items-center justify-center size-9 rounded-full bg-white text-orange-700">
+                                <i class="fa-brands fa-twitter"></i>
+                            </div>
+                            <div class="flex items-center justify-center size-9 rounded-full bg-white text-orange-700">
+                                <i class="fa-brands fa-linkedin-in"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <h4 class="font-semibold text-lg">Nour Ibrahim</h4>
+                    <p class="text-orange-600 font-medium">Graphic Designer</p>
+                    <p class="text-gray-500 text-sm">Creating modern brand identities</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer>
+        <div class="px-4 py-8 md:px-8 lg:px-16 bg-gray-800 text-white
+        flex flex-col 
+        md:grid md:grid-cols-2 md:gap-10">
+            <!-- Contact Form -->
+            <form class="w-full flex flex-col gap-5 mb-10 md:h-full">
+                <h3 class="text-sm sm:text-base md:text-lg font-semibold">
+                    Contact Us
+                </h3>
+                <input type="text" placeholder="Your Name" class="px-3 py-3 rounded-md bg-gray-700 border border-gray-600
+                text-xs sm:text-sm md:text-base placeholder-gray-400
+                focus:outline-none focus:border-blue-400 focus:ring-2 focus:ring-blue-500 transition">
+                <input type="email" placeholder="Your Email" class="px-3 py-3 rounded-md bg-gray-700 border border-gray-600
+                text-xs sm:text-sm md:text-base placeholder-gray-400
+                focus:outline-none focus:border-blue-400 focus:ring-2 focus:ring-blue-500 transition">
+                <textarea placeholder="Your Message" class="px-3 py-3 min-h-[180px] rounded-md bg-gray-700 border border-gray-600
+                text-xs sm:text-sm md:text-base placeholder-gray-400
+                focus:outline-none focus:border-blue-400 focus:ring-2 focus:ring-blue-500
+                resize-none transition">
+                </textarea>
+                <button type="submit" class="bg-blue-600 hover:bg-blue-700 transition rounded-md py-3
+                text-xs sm:text-sm md:text-base font-medium">
+                    Send Message
+                </button>
+            </form>
+            <!-- Information + Map -->
+            <div class="flex flex-col gap-10 h-full">
+                <!-- Contact Information -->
+                <div class="w-full mb-10 flex-1">
+                    <h3 class="text-sm sm:text-base md:text-lg font-semibold mb-4">
+                        Contact Information
+                    </h3>
+                    <div class="space-y-4">
+                        <!-- Address -->
+                        <div class="flex items-center justify-between bg-gray-700 p-3 rounded-md">
+                            <div>
+                                <p class="text-xs sm:text-sm md:text-base font-medium">Address</p>
+                                <p class="text-gray-400 text-xs sm:text-sm">
+                                    123 Business Street, Cairo, Egypt
+                                </p>
+                            </div>
+                            <div class="text-blue-400 text-lg">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+                        </div>
+                        <!-- Phone -->
+                        <div class="flex items-center justify-between bg-gray-700 p-3 rounded-md">
+                            <div>
+                                <p class="text-xs sm:text-sm md:text-base font-medium">Phone</p>
+                                <p class="text-gray-400 text-xs sm:text-sm">
+                                    +20 100 123 4567
+                                </p>
+                            </div>
+                            <div class="text-green-400 text-lg">
+                                <i class="fa-solid fa-phone"></i>
+                            </div>
+                        </div>
+                        <!-- Email -->
+                        <div class="flex items-center justify-between bg-gray-700 p-3 rounded-md">
+                            <div>
+                                <p class="text-xs sm:text-sm md:text-base font-medium">Email</p>
+                                <p class="text-gray-400 text-xs sm:text-sm">
+                                    contact@yourcompany.com
+                                </p>
+                            </div>
+                            <div class="text-purple-400 text-lg">
+                                <i class="fa-solid fa-envelope"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Map -->
+                <div class="w-full h-40 rounded-md bg-gradient-to-br from-blue-900 to-purple-900 
+                flex items-center justify-center text-gray-400 mb-10">
+                    <i class="fas fa-map text-xl sm:text-2xl md:text-3xl opacity-50"></i>
+                    <span class="ml-2 text-xs sm:text-sm md:text-base">
+                        Site Map
+                    </span>
+                </div>
+            </div>
+            <!-- Line -->
+            <div class="w-full h-[1px] bg-gray-600 mb-6 md:col-span-2"></div>
+            <!-- Social Media + Copyright -->
+            <div class="text-center space-y-4 md:col-span-2 md:flex md:items-center md:justify-between">
+                <p class="text-gray-400 text-xs sm:text-sm md:text-base">
+                    © 2023 Your Company. All rights reserved.
+                </p>
+                <div class="flex flex-row justify-center items-center gap-4  md:justify-between">
+                    <i class="fa-brands fa-facebook-f hover:text-blue-500 transition cursor-pointer"></i>
+                    <i class="fa-brands fa-twitter hover:text-sky-400 transition cursor-pointer"></i>
+                    <i class="fa-brands fa-linkedin-in hover:text-blue-400 transition cursor-pointer"></i>
+                    <i class="fa-brands fa-instagram hover:text-pink-400 transition cursor-pointer"></i>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+</body>
+
+</html>
